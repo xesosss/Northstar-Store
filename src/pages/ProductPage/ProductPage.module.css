@@ -1,0 +1,158 @@
+.page {
+  display: grid;
+  gap: 18px;
+}
+
+.backLink {
+  justify-self: start;
+  padding: 10px 14px;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+  gap: 28px;
+  padding: clamp(24px, 4vw, 36px);
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 34px;
+  box-shadow: var(--shadow);
+}
+
+.gallery {
+  display: grid;
+  place-items: center;
+  min-height: 500px;
+  padding: 32px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.94), rgba(220, 232, 227, 0.92));
+  border-radius: 30px;
+}
+
+.image {
+  width: 100%;
+  max-width: 360px;
+  max-height: 420px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.content {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+}
+
+.badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  padding: 7px 12px;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border-radius: 999px;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1;
+}
+
+.description {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.03rem;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.price {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+}
+
+.reviewCount {
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 16px;
+}
+
+.primaryButton {
+  color: #fff;
+  background: var(--surface-strong);
+}
+
+.secondaryButton {
+  color: var(--text);
+  background: var(--surface-muted);
+}
+
+.cartHint {
+  margin: 0;
+  color: var(--success);
+  font-weight: 700;
+}
+
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metaCard {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+}
+
+.metaCard span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 960px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 620px) {
+  .metaGrid {
+    grid-template-columns: 1fr;
+  }
+}

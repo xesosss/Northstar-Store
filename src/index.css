@@ -1,0 +1,72 @@
+:root {
+  font-family: 'Aptos', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1d2826;
+  background: #edf2ee;
+  --font-body: 'Aptos', 'Segoe UI', sans-serif;
+  --font-display: 'Bahnschrift', 'Aptos', sans-serif;
+  --bg: #edf2ee;
+  --surface: rgba(248, 250, 248, 0.82);
+  --surface-solid: #f8faf8;
+  --surface-strong: #1f3a35;
+  --surface-muted: #dce8e3;
+  --text: #1d2826;
+  --muted: #66756f;
+  --line: rgba(31, 58, 53, 0.12);
+  --accent: #4f786d;
+  --accent-dark: #2a4d45;
+  --accent-soft: #dce9e4;
+  --success: #2f7a5c;
+  --shadow: 0 24px 60px rgba(31, 58, 53, 0.1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(79, 120, 109, 0.17), transparent 32%),
+    radial-gradient(circle at 85% 12%, rgba(198, 208, 203, 0.28), transparent 24%),
+    linear-gradient(180deg, #f7f9f7 0%, #eff3f0 48%, #e7eeea 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  color: #fff;
+  background: var(--accent);
+}

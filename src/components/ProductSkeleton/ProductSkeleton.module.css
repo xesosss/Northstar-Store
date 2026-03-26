@@ -1,0 +1,145 @@
+.card,
+.detail {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: var(--shadow);
+}
+
+.skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    transparent 100%
+  );
+  transform: translateX(-100%);
+  animation: shimmer 1.4s infinite;
+}
+
+.card {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 28px;
+}
+
+.cardImage,
+.cardLine,
+.priceStub,
+.ratingStub,
+.buttonLine,
+.detailImage,
+.detailTitle,
+.detailLine,
+.priceLine,
+.actionLine,
+.badge {
+  background: rgba(31, 58, 53, 0.08);
+}
+
+.cardImage {
+  min-height: 240px;
+  border-radius: 24px;
+}
+
+.cardLine,
+.detailLine {
+  min-height: 16px;
+  border-radius: 999px;
+}
+
+.shortLine {
+  width: 56%;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.priceStub,
+.ratingStub {
+  height: 16px;
+  border-radius: 999px;
+}
+
+.priceStub {
+  width: 32%;
+}
+
+.ratingStub {
+  width: 40%;
+}
+
+.buttonLine {
+  min-height: 48px;
+  border-radius: 16px;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1fr);
+  gap: 28px;
+  padding: clamp(22px, 4vw, 34px);
+  border-radius: 32px;
+}
+
+.detailImage {
+  min-height: 440px;
+  border-radius: 28px;
+}
+
+.detailContent {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+}
+
+.badges {
+  display: flex;
+  gap: 10px;
+}
+
+.badge {
+  width: 120px;
+  height: 34px;
+  border-radius: 999px;
+}
+
+.detailTitle {
+  height: 52px;
+  border-radius: 18px;
+}
+
+.priceLine {
+  width: 36%;
+  min-height: 28px;
+  border-radius: 999px;
+}
+
+.actionLine {
+  min-height: 52px;
+  border-radius: 18px;
+}
+
+@keyframes shimmer {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@media (max-width: 860px) {
+  .detail {
+    grid-template-columns: 1fr;
+  }
+
+  .detailImage {
+    min-height: 320px;
+  }
+}

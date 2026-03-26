@@ -1,0 +1,167 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  gap: 24px;
+}
+
+.formCard,
+.summaryCard,
+.emptyState,
+.successState {
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 32px;
+  box-shadow: var(--shadow);
+}
+
+.formCard,
+.summaryCard,
+.emptyState,
+.successState {
+  padding: clamp(24px, 4vw, 34px);
+}
+
+.formCard {
+  display: grid;
+  gap: 18px;
+}
+
+.header {
+  display: grid;
+  gap: 8px;
+}
+
+.header h1,
+.emptyState h1,
+.successState h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1;
+}
+
+.eyebrow {
+  color: var(--accent-dark);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.field {
+  display: grid;
+  gap: 10px;
+}
+
+.field span {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 14px 16px;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: 2px solid rgba(79, 120, 109, 0.18);
+  border-color: rgba(79, 120, 109, 0.4);
+}
+
+.field small {
+  color: var(--accent-dark);
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 12px 18px;
+  color: #fff;
+  background: var(--surface-strong);
+  border: none;
+  border-radius: 16px;
+}
+
+.summaryCard {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+  height: fit-content;
+}
+
+.summaryList {
+  display: grid;
+  gap: 12px;
+}
+
+.summaryItem,
+.summaryTotal,
+.successRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.summaryItem {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.summaryItem span {
+  color: var(--muted);
+}
+
+.summaryTotal {
+  padding-top: 6px;
+  font-size: 1.06rem;
+}
+
+.emptyState,
+.successState {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.emptyState p,
+.successState p {
+  margin: 0;
+  max-width: 54ch;
+  color: var(--muted);
+}
+
+.successCard {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 560px);
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.46);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  text-align: left;
+}
+
+@media (max-width: 980px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .summaryItem,
+  .summaryTotal,
+  .successRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
